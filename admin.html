@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add photos | DM BLOCK WEDDINGS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<header class="glass bar"><strong>Photo manager</strong><nav><a href="index.html">View website</a></nav></header>
+<main>
+<section class="hero glass">
+<h1>Add photos</h1>
+<input id="caption" placeholder="Caption (optional)">
+<label class="btn">Choose photos<input id="files" type="file" accept="image/*" multiple hidden></label>
+<button class="btn" id="publish">Download photos.js</button>
+<p id="status" role="status"></p>
+<p>To show new photos to visitors, upload the downloaded photos.js to your website folder, replacing the old one.</p>
+</section>
+<div id="grid" class="grid"></div>
+</main>
+<script src="photos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
