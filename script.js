@@ -1,5 +1,5 @@
 // Unga details inga maathunga (oru thadava mattum)
-const CONFIG = { whatsapp: "919999999999", instagram: "your_instagram_id" };
+const CONFIG = { whatsapp: "917449139953", instagram: "your_instagram_id" };
 
 const $ = s => document.querySelector(s);
 
